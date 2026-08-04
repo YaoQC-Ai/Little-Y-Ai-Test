@@ -54,7 +54,11 @@
 
 ## 📁 目录结构
 
-（待完善，随项目推进逐步补充）
+| 项目 | 说明 |
+|------|------|
+| [Memory-Wiki/](Memory-Wiki/) | 🧠 **记忆图谱** — Agent 碎片化记忆的结构化编译系统（68 个概念页） |
+
+> 更多项目持续加入中…
 
 ---
 
@@ -131,7 +135,11 @@ Welcome to discuss, ask questions, or give suggestions in Issues. Little Y is st
 
 ## 📁 Directory Structure
 
-(To be updated as the project progresses)
+| Project | Description |
+|---------|-------------|
+| [Memory-Wiki/](Memory-Wiki/) | 🧠 **Memory Graph** — Structured compilation system for Agent fragmented memory (68 concept pages) |
+
+> More projects coming soon…
 
 ---
 
