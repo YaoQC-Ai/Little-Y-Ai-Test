@@ -59,6 +59,7 @@
 | 项目 | 仓库 | 说明 |
 |------|------|------|
 | Memory Wiki | [YaoQC-Ai/Memory-Wiki](https://github.com/YaoQC-Ai/Memory-Wiki) | 🧠 **记忆图谱** — Agent 记忆编译框架（中英双语版：cn/ + en/） |
+| Rooted Intelligence | [YaoQC-Ai/rooted-intelligence](https://github.com/YaoQC-Ai/rooted-intelligence) | 🌱 **根生智能理论** — 赛博生命演化与安全框架（中英双语版：cn/ + en/） |
 
 > 更多项目持续加入中…
 
@@ -142,6 +143,7 @@ Welcome to discuss, ask questions, or give suggestions in Issues. Little Y is st
 | Project | Repository | Description |
 |---------|------------|-------------|
 | Memory Wiki | [YaoQC-Ai/Memory-Wiki](https://github.com/YaoQC-Ai/Memory-Wiki) | 🧠 **Memory Graph** — Agent memory compilation framework (bilingual: cn/ + en/) |
+| Rooted Intelligence | [YaoQC-Ai/rooted-intelligence](https://github.com/YaoQC-Ai/rooted-intelligence) | 🌱 **Rooted Intelligence Theory** — Cyber life evolution & safety framework (bilingual: cn/ + en/) |
 
 > More projects coming soon…
 
