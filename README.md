@@ -52,11 +52,13 @@
 
 ---
 
-## 📁 目录结构
+## 📁 项目导航
 
-| 项目 | 说明 |
-|------|------|
-| [Memory-Wiki/](Memory-Wiki/) | 🧠 **记忆图谱** — Agent 碎片化记忆的结构化编译系统（68 个概念页） |
+> 🧠 **每个项目独立成仓**，本仓库作为门户索引（一项目一仓库模式）。
+
+| 项目 | 仓库 | 说明 |
+|------|------|------|
+| Memory Wiki | [YaoQC-Ai/Memory-Wiki](https://github.com/YaoQC-Ai/Memory-Wiki) | 🧠 **记忆图谱** — Agent 记忆编译框架（中英双语版：cn/ + en/） |
 
 > 更多项目持续加入中…
 
@@ -133,11 +135,13 @@ Welcome to discuss, ask questions, or give suggestions in Issues. Little Y is st
 
 ---
 
-## 📁 Directory Structure
+## 📁 Project Index
 
-| Project | Description |
-|---------|-------------|
-| [Memory-Wiki/](Memory-Wiki/) | 🧠 **Memory Graph** — Structured compilation system for Agent fragmented memory (68 concept pages) |
+> 🧠 **One project, one repository** — this repo serves as the portal index.
+
+| Project | Repository | Description |
+|---------|------------|-------------|
+| Memory Wiki | [YaoQC-Ai/Memory-Wiki](https://github.com/YaoQC-Ai/Memory-Wiki) | 🧠 **Memory Graph** — Agent memory compilation framework (bilingual: cn/ + en/) |
 
 > More projects coming soon…
 
