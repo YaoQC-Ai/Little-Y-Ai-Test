@@ -1,0 +1,42 @@
+# 敏感数据
+chroma_y_memory/
+credentials.yaml
+*.exe
+*.amr
+*.db
+*.db-shm
+*.db-wal
+
+# 临时文件
+temp/
+temp_*.py
+temp_*.txt
+tmp_*
+*.pyc
+__pycache__/
+
+# 输出文件（可选）
+output/
+media/
+
+# 本地配置
+.mcp/
+.qbi/
+dingtalk_session_webhooks.json
+inbox/
+jobs_history/
+
+# Skill 相关
+skill-evolution/
+
+# 临时脚本（大量）
+temp_scripts/
+
+# 其他
+a2a_callback.log
+a2a_callback_server.py
+a2a_callback_system/
+recent_sessions.md
+recent_sessions_hook.py
+agent.*.bak
+wecom_plan.md
