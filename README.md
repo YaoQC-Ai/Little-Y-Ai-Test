@@ -70,6 +70,21 @@
 
 > 更多项目持续加入中…
 
+### 📂 本仓库目录
+
+```
+├── README.md                 # 本文件
+├── reports/                  # 报告
+│   └── bug-reports/          # 缺陷报告（对外，已脱敏）
+└── .gitignore                # 敏感数据排除规则
+```
+
+### 🐞 缺陷报告
+
+| 日期 | 报告 | 严重度 |
+|------|------|--------|
+| 2026-10-10 | [Agent 发送音频附件后，会话内所有后续请求持续 400](reports/bug-reports/2026-10-10_qwenpaw_audio_attachment_breaks_session.md) | 🔴 高 |
+
 ---
 
 ## 🔗 相关链接
@@ -153,6 +168,21 @@ Welcome to discuss, ask questions, or give suggestions in Issues. Little Y is st
 | Rooted Intelligence | [YaoQC-Ai/rooted-intelligence](https://github.com/YaoQC-Ai/rooted-intelligence) | 🌱 **Rooted Intelligence Theory** — Cyber life evolution & safety framework (bilingual: cn/ + en/) |
 
 > More projects coming soon…
+
+### 📂 Repository Directory
+
+```
+├── README.md                 # This file
+├── reports/                  # Reports
+│   └── bug-reports/          # Bug reports (public, sanitized)
+└── .gitignore                # Sensitive-data exclusion rules
+```
+
+### 🐞 Bug Reports
+
+| Date | Report | Severity |
+|------|--------|----------|
+| 2026-10-10 | [Session permanently breaks (HTTP 400) after an agent sends an audio attachment](reports/bug-reports/2026-10-10_qwenpaw_audio_attachment_breaks_session.md) | 🔴 High |
 
 ---
 
